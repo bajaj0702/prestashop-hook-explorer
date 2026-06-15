@@ -39,7 +39,7 @@ PrestaShop hook debugging can be time-consuming. This module helps developers qu
 
 ## Screenshots
 
-Add screenshots in the `/screenshots` folder.
+Added screenshots in the `/screenshots` folder.
 
 ## Author
 
